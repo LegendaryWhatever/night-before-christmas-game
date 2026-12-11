@@ -1,0 +1,32 @@
+{
+"BREFS": {
+"belfry": "brefs__belfry.jpg",
+"chubHut": "brefs__chubHut.jpg",
+"church": "brefs__church.jpg",
+"forge": "brefs__forge.jpg",
+"longHut": "brefs__longHut.jpg",
+"mill": "brefs__mill.jpg",
+"poorHut": "brefs__poorHut.jpg",
+"shinok": "brefs__shinok.jpg",
+"soloHut": "brefs__soloHut.jpg"
+},
+"PREFS": {
+"broom": "prefs__broom.jpg",
+"hat": "prefs__hat.jpg",
+"moon": "prefs__moon.jpg",
+"pouch": "prefs__pouch.jpg",
+"snuffbox": "prefs__snuffbox.jpg",
+"staff": "prefs__staff.jpg",
+"stars": "prefs__stars.jpg",
+"whip": "prefs__whip.jpg"
+},
+"REFS": {
+"chort": "refs__chort.jpg",
+"chub": "refs__chub.jpg",
+"kum": "refs__kum.jpg",
+"pisar": "refs__pisar.jpg",
+"soloha": "refs__soloha.jpg",
+"solohaHome": "refs__solohaHome.jpg",
+"vakula": "refs__vakula.jpg"
+}
+}
